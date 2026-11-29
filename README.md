@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Harsh Sharma" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:ff5a1f&height=190&section=header&text=Harsh%20Sharma&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%26%20AI%20Software%20Engineer&descAlignY=58&descSize=20" />
+<img width="100%" alt="Harsh Sharma" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:ff5a1f&height=190&section=header&text=Harsh%20Sharma&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20and%20AI%20Software%20Engineer&descAlignY=58&descSize=20" />
 
 <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=Figtree&weight=600&size=22&pause=1200&color=FF5A1F&center=true&vCenter=true&width=720&lines=Full+Stack+%26+AI+Software+Engineer;Spring+Boot%2C+FastAPI+%26+Node.js+backends;Async+microservices+on+AWS;RAG+%26+LLM+pipelines+in+production" />
 
