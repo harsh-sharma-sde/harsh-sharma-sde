@@ -6,6 +6,7 @@
 
 <br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-harsh--sharma--sde.vercel.app-FF5A1F?style=for-the-badge&logo=vercel&logoColor=white)](https://harsh-sharma-sde.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harsh-sharma-5112b4185)
 [![Email](https://img.shields.io/badge/Email-harsh.sde.tech%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harsh.sde.tech@gmail.com)
 
@@ -177,7 +178,7 @@ A Python script that ingests a rules file into a local Chroma vector database an
 
 **Open to full stack, backend and AI engineering roles. Say hello! 👇**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/harsh-sharma-5112b4185) [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:harsh.sde.tech@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Visit-my_portfolio-FF5A1F?style=flat-square&logo=vercel&logoColor=white)](https://harsh-sharma-sde.vercel.app) [![Resume](https://img.shields.io/badge/Download-resume-1A1A1A?style=flat-square&logo=readthedocs&logoColor=white)](https://harsh-sharma-sde.vercel.app/Harsh-Sharma-Resume.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/harsh-sharma-5112b4185) [![Email](https://img.shields.io/badge/Email-Say_hello-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:harsh.sde.tech@gmail.com)
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a1a,100:ff5a1f&height=110&section=footer" />
 
